@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+plc_live/
+.ide_baseline/
+_push_backups/
+bridge/tia_bridge.log
+*.log
+test/
+bridge_target.txt
